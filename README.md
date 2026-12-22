@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Priscilla 👋
 
-<!--
-**Priscillamaina/Priscillamaina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a field researcher and data specialist based in Nairobi, Kenya, with over 10 years of experience.
 
-Here are some ideas to get you started:
+## What I do
+- Field data collection and supervision of field teams
+- Digital data capture with ODK, REDCap, SurveyCTO and CAPI
+- Qualitative interview transcription (Swahili to English)
+- Freelance Swahili–English translation quality evaluation (OneForma)
+- IDELA early childhood development assessments and anthropometric measurements
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Where I've worked
+APHRC, KEMRI-Wellcome Trust, Aga Khan University and Concern Worldwide
+
+## Languages
+Swahili (native), English (professional working proficiency), Kikuyu (fluent) and Kamba
